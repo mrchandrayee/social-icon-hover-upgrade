@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+:root{--canvas:#eef2f7;--ink:#101114;--muted:#777e89;--blue:#3478f6;--raised: -8px -8px 16px #fff,8px 8px 16px #cfd5df}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--canvas);color:var(--ink);font-family:Inter,Arial,sans-serif;padding:42px 20px 35px}
+.page{width:min(100%,560px);margin:0 auto}
+.hero{text-align:center;margin:0 0 42px}
+.hero h1{margin:0;color:#3478f6;font-size:clamp(1.8rem,5vw,2.55rem);line-height:1.02;font-weight:950;letter-spacing:-.045em}
+.hero p{margin:6px 0 0;font-size:.85rem;font-weight:900;letter-spacing:.04em}
+.demo{margin-bottom:34px}
+.demo h2{text-align:center;font-size:1.12rem;font-weight:850;letter-spacing:-.025em;margin:0 0 17px}
+.social-row{display:flex;justify-content:center;align-items:center;gap:14px}
+.social{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;text-decoration:none;outline-offset:5px;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s cubic-bezier(.2,.8,.2,1),background .35s,color .35s}
+.social svg{width:21px;height:21px;display:block;fill:currentColor}
+.social.instagram svg{fill:none;stroke:currentColor;stroke-width:1.9}
+.social.instagram svg .dot{fill:currentColor;stroke:none}
+.basic{background:#fff;color:#656a73;box-shadow:0 5px 12px rgba(35,48,68,.11),0 1px 3px rgba(35,48,68,.07)}
+.basic:hover,.basic:focus-visible{transform:translateY(-4px);color:#fff;box-shadow:0 8px 18px rgba(35,48,68,.18)}
+.basic.facebook:hover,.basic.facebook:focus-visible{background:#1877f2}
+.basic.instagram:hover,.basic.instagram:focus-visible{background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045)}
+.basic.x-twitter:hover,.basic.x-twitter:focus-visible{background:#111}
+.basic.linkedin:hover,.basic.linkedin:focus-visible{background:#0a66c2}
+.premium{background:#eef2f7;color:#737b87;box-shadow:-8px -8px 16px #fff,8px 8px 16px #cfd5df;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s cubic-bezier(.2,.8,.2,1),color .35s,background .35s}
+.premium:hover,.premium:focus-visible{transform:translateY(-3px);box-shadow:inset -6px -6px 12px #fff,inset 6px 6px 12px #cfd5df}
+.premium.facebook:hover,.premium.facebook:focus-visible{color:#1877f2}
+.premium.instagram:hover,.premium.instagram:focus-visible{color:#e1306c}
+.premium.x-twitter:hover,.premium.x-twitter:focus-visible{color:#111}
+.premium.linkedin:hover,.premium.linkedin:focus-visible{color:#0a66c2}
+footer{text-align:center;color:#3478f6;font-size:clamp(1.05rem,3vw,1.35rem);font-weight:900;letter-spacing:-.025em;margin:42px auto 0;text-transform:capitalize}
+@media(max-width:420px){body{padding:34px 14px}.social-row{gap:11px}.social{width:54px;height:54px;border-radius:15px}.demo h2{font-size:1.02rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;scroll-behavior:auto!important}}
